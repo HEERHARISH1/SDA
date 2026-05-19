@@ -1,0 +1,77 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "AdminDashboard",
+            "request": "launch",
+            "mainClass": "AdminDashboard",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "CreateAccountPage",
+            "request": "launch",
+            "mainClass": "CreateAccountPage",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "LoginPage",
+            "request": "launch",
+            "mainClass": "LoginPage",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "Main",
+            "request": "launch",
+            "mainClass": "Main",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "ModeSelectionPage",
+            "request": "launch",
+            "mainClass": "ModeSelectionPage",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "OwnerModePage",
+            "request": "launch",
+            "mainClass": "OwnerModePage",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "UserModePage",
+            "request": "launch",
+            "mainClass": "UserModePage",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "ViewActiveProductsPage_u",
+            "request": "launch",
+            "mainClass": "ViewActiveProductsPage_u",
+            "projectName": "Java_SDA_project_c96f42be"
+        },
+        {
+            "type": "java",
+            "name": "ViewProductsPage",
+            "request": "launch",
+            "mainClass": "ViewProductsPage",
+            "projectName": "Java_SDA_project_c96f42be"
+        }
+    ]
+}
